@@ -55,8 +55,8 @@ npm install
 
 ## Test results
 
-![Test results](assets/test.png)
+![Test results](assets/test.PNG)
 
 ## Code coverage
 
-![Code coverage](assets/coverage.png)
+![Code coverage](assets/coverage.PNG)
